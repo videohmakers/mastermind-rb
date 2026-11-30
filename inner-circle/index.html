@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakieta Biznesu THE INNER CIRCLE – potwierdź swój udział</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pink:#E6367B; --pink-soft:#FBE4ED; --wrzos:#C48BCF; --orange:#EBA44C;
+    --bg:#F4F1F5; --card:#FFFFFF; --muted:#EFEAF1; --ink:#3B3742; --text:#55505c; --grey:#8a8590;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:'Poppins',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px}
+  .stripe{display:flex;height:8px}
+  .stripe span{flex:1}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--pink);margin:0 0 10px}
+  h1{font-size:clamp(30px,6vw,46px);line-height:1.08;color:var(--ink);margin:0 0 6px;font-weight:800;letter-spacing:-.01em}
+  h1 em{font-style:normal;color:var(--pink)}
+  .lead{font-size:18px;color:var(--text);margin:16px 0 28px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 28px}
+  .fact{background:var(--card);border-radius:18px;padding:16px 18px}
+  .fact b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);font-weight:600;margin-bottom:4px}
+  .fact span{color:var(--ink);font-weight:600;font-size:16px;line-height:1.35}
+  .card{background:var(--card);border-radius:22px;padding:28px}
+  .card + .card{margin-top:18px}
+  h2{font-size:22px;color:var(--ink);margin:0 0 10px;font-weight:700}
+  .free{background:var(--pink-soft);border-radius:18px;padding:18px 20px;margin:0 0 18px;color:var(--ink)}
+  .free strong{color:var(--pink)}
+  .deadline{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;margin:4px 0 22px}
+  label{display:block;font-weight:600;color:var(--ink);font-size:15px;margin:0 0 6px}
+  .field{margin:0 0 18px}
+  input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid transparent;border-radius:14px;padding:13px 16px;outline:none;transition:border-color .15s}
+  input[type=text]:focus,input[type=email]:focus,input[type=tel]:focus{border-color:var(--wrzos)}
+  .choices{display:grid;gap:10px}
+  .choice{display:flex;align-items:center;gap:12px;background:var(--bg);border:2px solid transparent;border-radius:14px;padding:12px 16px;cursor:pointer;font-weight:500;color:var(--ink)}
+  .choice input{accent-color:var(--pink);width:20px;height:20px;margin:0;flex:none}
+  .choice:has(input:checked){border-color:var(--pink);background:var(--pink-soft)}
+  .consent{display:flex;gap:12px;align-items:flex-start;background:var(--muted);border-radius:14px;padding:14px 16px;cursor:pointer;font-weight:500;color:var(--ink);font-size:15px;line-height:1.5}
+  .consent input{accent-color:var(--pink);width:20px;height:20px;margin:2px 0 0;flex:none}
+  .consent a{color:var(--pink);font-weight:600}
+  .err{color:#c0264f;font-size:14px;font-weight:500;margin-top:6px;display:none}
+  .field.invalid .err{display:block}
+  .field.invalid input[type=text],.field.invalid input[type=email],.field.invalid input[type=tel]{border-color:#c0264f}
+  button{font:inherit;font-weight:700;font-size:17px;color:#fff;background:var(--pink);border:0;border-radius:999px;padding:16px 28px;width:100%;cursor:pointer;margin-top:6px;transition:transform .1s,opacity .15s}
+  button:hover{transform:translateY(-1px)}
+  button:disabled{opacity:.6;cursor:default;transform:none}
+  .note{font-size:13px;color:var(--grey);margin:14px 0 0;text-align:center}
+  .done{display:none;text-align:center;padding:36px 28px}
+  .done .big{font-size:48px;line-height:1;margin-bottom:8px}
+  .done h2{font-size:26px}
+  .closed{display:none;text-align:center}
+  details{background:var(--card);border-radius:22px;padding:0;margin-top:18px}
+  summary{cursor:pointer;list-style:none;padding:22px 28px;font-weight:700;color:var(--ink);font-size:18px;display:flex;justify-content:space-between;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+';color:var(--pink);font-size:26px;font-weight:600;line-height:1}
+  details[open] summary::after{content:'–'}
+  .reg{padding:0 28px 28px;font-size:14px;line-height:1.65}
+  .reg h3{font-size:15px;color:var(--ink);margin:22px 0 8px}
+  .reg ol{padding-left:22px;margin:0}
+  .reg li{margin:0 0 6px}
+  .reg a{color:var(--pink)}
+  .reg-lead{margin:0}
+  footer{text-align:center;font-size:13px;color:var(--grey);margin-top:36px}
+  footer a{color:var(--grey)}
+  @media (max-width:600px){
+    .facts{grid-template-columns:1fr}
+    .card{padding:22px}
+    summary{padding:20px 22px}
+    .reg{padding:0 22px 22px}
+  }
+</style>
+</head>
+<body>
+<div class="stripe"><span style="background:var(--pink)"></span><span style="background:var(--orange)"></span><span style="background:var(--wrzos)"></span></div>
+
+<main class="wrap">
+  <p class="eyebrow">Rakieta Biznesu · Mastermind</p>
+  <h1>THE INNER <em>CIRCLE</em></h1>
+  <p class="lead">Nasz bliski krąg: kameralne spotkanie na żywo, rozmowy, networking i czas razem poza światem ekranów. Kuchnia, która zabiera w trzy podróże: do słonecznej Italii, szykownej Francji i pełnej życia Ameryki. I wnętrza w stylu Hamptons, wybrane nie bez powodu&nbsp;😉</p>
+
+  <div class="facts">
+    <div class="fact"><b>Kiedy</b><span>15 stycznia 2027</span></div>
+    <div class="fact"><b>Godziny</b><span>12:00–16:00</span></div>
+    <div class="fact"><b>Gdzie</b><span>Flaming &amp; Co, Chopina 5, Warszawa</span></div>
+  </div>
+
+  <section class="card" id="formCard">
+    <h2>Potwierdź swój udział</h2>
+    <div class="free">Twoje miejsce jest <strong>zawarte w ramach Mastermindu</strong>. Nie kupujesz biletu i nie dokonujesz żadnej płatności. Żeby oficjalnie zarezerwować miejsce, wypełnij formularz i zaakceptuj regulamin.</div>
+    <span class="deadline">Na potwierdzenie czekam do 15 grudnia 2026</span>
+
+    <form id="rsvp" novalidate>
+      <div class="field" data-f="name">
+        <label for="name">Imię i nazwisko</label>
+        <input type="text" id="name" autocomplete="name" required>
+        <div class="err">Wpisz imię i nazwisko.</div>
+      </div>
+      <div class="field" data-f="email">
+        <label for="email">Adres e-mail</label>
+        <input type="email" id="email" autocomplete="email" required>
+        <div class="err">Wpisz poprawny adres e-mail.</div>
+      </div>
+      <div class="field" data-f="phone">
+        <label for="phone">Numer telefonu</label>
+        <input type="tel" id="phone" autocomplete="tel" required>
+        <div class="err">Wpisz numer telefonu.</div>
+      </div>
+      <div class="field" data-f="meat">
+        <label>Czy jesz mięso?</label>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="meat" value="Tak"> Tak</label>
+          <label class="choice"><input type="radio" name="meat" value="Nie, wybieram dania wegetariańskie"> Nie, wybieram dania wegetariańskie</label>
+        </div>
+        <div class="err">Wybierz jedną odpowiedź.</div>
+      </div>
+      <div class="field" data-f="terms">
+        <label class="consent"><input type="checkbox" id="terms"> <span>Akceptuję <a href="#regulamin" id="regLink">regulamin wydarzenia</a>, w tym zasady rezygnacji oraz zgodę na utrwalanie i rozpowszechnianie mojego wizerunku.</span></label>
+        <div class="err">Akceptacja regulaminu jest wymagana do potwierdzenia udziału.</div>
+      </div>
+      <button type="submit" id="submitBtn">Potwierdzam swój udział</button>
+      <p class="note">Bez wypełnionego formularza nie mogę potwierdzić Twojego udziału.</p>
+    </form>
+  </section>
+
+  <section class="card done" id="done">
+    <div class="big">🚀</div>
+    <h2>Twoje miejsce jest potwierdzone!</h2>
+    <p>Dziękuję! Informacje organizacyjne wyślę Ci w styczniu. Do zobaczenia w Inner Circle 🤍<br>Monika</p>
+  </section>
+
+  <section class="card closed" id="closed">
+    <h2>Potwierdzenia są już zamknięte</h2>
+    <p>Termin na potwierdzenie udziału minął 15 grudnia 2026. W razie pytań napisz na <a href="mailto:kontakt@monikabochynska.pl" style="color:var(--pink)">kontakt@monikabochynska.pl</a>.</p>
+  </section>
+
+  <details id="regulamin">
+    <summary>Regulamin wydarzenia</summary>
+    <div class="reg">
+      <p class="reg-lead"><strong>Regulamin wydarzenia Rakieta Biznesu THE INNER CIRCLE – Styczeń 2027</strong></p>
+      <p>Niniejszy Regulamin określa zasady potwierdzania udziału oraz uczestnictwa uczestniczek programu Rakieta Biznesu – Mastermind w wydarzeniu „Rakieta Biznesu THE INNER CIRCLE – Styczeń 2027”, organizowanym przez BWT SOLUTIONS Sp. z o.o. Akceptacja Regulaminu jest warunkiem potwierdzenia udziału.</p>
+      <h3>§ 1. Informacje ogólne</h3>
+<ol>
+<li>Wydarzenie „Rakieta Biznesu THE INNER CIRCLE – Styczeń 2027”, zwane dalej „Wydarzeniem”, organizuje BWT SOLUTIONS Spółka z ograniczoną odpowiedzialnością z siedzibą przy ul. Wolumen 16 lok. 15, 01-912 Warszawa, NIP: 1182274748, REGON: 527173014, zwana dalej „Organizatorem”.</li>
+<li>Kontakt z Organizatorem: kontakt@monikabochynska.pl.</li>
+<li>Wydarzenie odbędzie się 15 stycznia 2027 r. w godzinach 12:00–16:00 w restauracji Flaming &amp; Co, ul. Fryderyka Chopina 5, 00-559 Warszawa.</li>
+<li>Godziny rozpoczęcia i zakończenia Wydarzenia mogą ulec przesunięciu o nie więcej niż 1 godzinę. O ostatecznych godzinach Organizator poinformuje Uczestniczki drogą elektroniczną. Takie przesunięcie nie stanowi istotnej zmiany Wydarzenia, nie uprawnia do bezpłatnej rezygnacji po terminie wskazanym w § 3 ust. 3 i nie zwalnia z opłaty, o której mowa w § 3 ust. 5.</li>
+<li>Wydarzenie ma charakter kameralnego spotkania networkingowo-rozwojowego. Jego celem jest budowanie relacji biznesowych, wymiana doświadczeń, integracja uczestniczek oraz wspieranie ich rozwoju osobistego i zawodowego.</li>
+<li>Program Wydarzenia może obejmować w szczególności:
+<ol type="a">
+<li>networking i aktywności integracyjne;</li>
+<li>indywidualne prezentacje uczestniczek;</li>
+<li>spotkania i aktywności prowadzone przez zaproszone ekspertki;</li>
+<li>działania wspierające rozwój osobisty, przedsiębiorczość i budowanie marki osobistej.</li>
+</ol></li>
+<li>Szczegółowy harmonogram ustala Organizator. Może on podlegać zmianom organizacyjnym z zachowaniem głównego charakteru i celu Wydarzenia.</li>
+<li>Uczestniczką Wydarzenia w rozumieniu Regulaminu jest pełnoletnia uczestniczka programu Rakieta Biznesu – Mastermind, posiadająca pełną zdolność do czynności prawnych, która potwierdziła udział zgodnie z § 3, zwana dalej „Uczestniczką”.</li>
+<li>Każda Uczestniczka zobowiązana jest do przestrzegania Regulaminu oraz zasad obowiązujących w miejscu Wydarzenia.</li>
+</ol>
+
+<h3>§ 2. Warunki uczestnictwa</h3>
+<ol>
+<li>Uczestniczki programu Rakieta Biznesu – Mastermind biorą udział w Wydarzeniu bez dodatkowych opłat, w ramach świadczeń przewidzianych w programie.</li>
+<li>Warunkiem udziału jest potwierdzenie udziału zgodnie z § 3.</li>
+<li>Prawo do udziału w Wydarzeniu jest osobiste. Jego przekazanie innej osobie wymaga uprzedniej zgody Organizatora wyrażonej drogą elektroniczną.</li>
+<li>Udział w Wydarzeniu obejmuje:
+<ol type="a">
+<li>udział w Wydarzeniu i aktywnościach przewidzianych przez Organizatora;</li>
+<li>udział w spotkaniach networkingowych i aktywnościach z zaproszonymi ekspertkami;</li>
+<li>posiłek obejmujący przystawki, danie główne oraz napoje.</li>
+</ol></li>
+<li>Udział w Wydarzeniu nie obejmuje:
+<ol type="a">
+<li>kosztów dojazdu i powrotu;</li>
+<li>kosztów noclegu;</li>
+<li>wydatków osobistych Uczestniczki;</li>
+<li>indywidualnego ubezpieczenia NNW;</li>
+<li>dodatkowych usług i produktów nieujętych w opisie Wydarzenia.</li>
+</ol></li>
+<li>Uczestniczki zapewniają sobie dojazd i ewentualny nocleg we własnym zakresie i na własny koszt.</li>
+</ol>
+
+<h3>§ 3. Potwierdzenie udziału i rezygnacja</h3>
+<ol>
+<li>Uczestniczki programu Rakieta Biznesu – Mastermind potwierdzają udział, wypełniając formularz zgłoszeniowy na stronie Wydarzenia i akceptując Regulamin.</li>
+<li>Potwierdzenie udziału musi nastąpić najpóźniej do 15 grudnia 2026 r. Brak potwierdzenia w tym terminie oznacza rezygnację z udziału. Po tym terminie potwierdzenie udziału nie jest możliwe.</li>
+<li>Uczestniczka, która potwierdziła udział, może zrezygnować z uczestnictwa bez ponoszenia kosztów do 5 stycznia 2027 r. włącznie.</li>
+<li>Rezygnację należy zgłosić drogą elektroniczną na adres kontakt@monikabochynska.pl. O zachowaniu terminu decyduje data wysłania wiadomości.</li>
+<li>Rezygnacja zgłoszona po 5 stycznia 2027 r. lub nieobecność na Wydarzeniu wiąże się z obowiązkiem wniesienia opłaty rekompensacyjnej w wysokości 299,00 zł. Opłata jest płatna w terminie 7 dni od otrzymania wezwania mailowego od Organizatora, w sposób wskazany w wezwaniu, z zastrzeżeniem bezwzględnie obowiązujących przepisów prawa.</li>
+<li>Opłata, o której mowa w ust. 5, dotyczy wyłącznie Uczestniczek, które potwierdziły udział w Wydarzeniu.</li>
+<li>Brak dojazdu, opóźniony lub odwołany lot, pociąg albo inny środek transportu nie zwalnia z opłaty, o której mowa w ust. 5.</li>
+</ol>
+
+<h3>§ 4. Zasady organizacyjne, odpowiedzialność i bezpieczeństwo</h3>
+<ol>
+<li>Uczestniczki zobowiązane są do przestrzegania Regulaminu, zasad obowiązujących w miejscu Wydarzenia oraz przepisów prawa.</li>
+<li>Uczestniczki zobowiązane są do przestrzegania zasad bezpieczeństwa oraz poleceń organizacyjnych Organizatora lub osób upoważnionych do obsługi Wydarzenia.</li>
+<li>Uczestniczki zobowiązane są niezwłocznie informować Organizatora o sytuacjach mogących mieć wpływ na bezpieczeństwo innych osób.</li>
+<li>Organizator może odmówić wstępu lub zobowiązać do opuszczenia Wydarzenia osobę:
+<ol type="a">
+<li>znajdującą się pod widocznym wpływem alkoholu, środków odurzających lub innych substancji, jeżeli jej stan stwarza zagrożenie dla bezpieczeństwa;</li>
+<li>zachowującą się agresywnie, obraźliwie lub w sposób naruszający bezpieczeństwo innych Uczestniczek;</li>
+<li>posiadającą niebezpieczne przedmioty lub substancje;</li>
+<li>rażąco naruszającą postanowienia Regulaminu.</li>
+</ol></li>
+<li>Organizator zaleca wykupienie indywidualnego ubezpieczenia NNW na czas Wydarzenia. Organizator nie zapewnia indywidualnych polis NNW, chyba że poinformuje o tym odrębnie.</li>
+<li>Organizator nie ponosi odpowiedzialności za szkody powstałe wskutek indywidualnych działań Uczestniczek, za które nie odpowiada na podstawie przepisów prawa.</li>
+<li>Uczestniczka ponosi odpowiedzialność za szkody wyrządzone innym Uczestniczkom, Organizatorowi lub właścicielowi obiektu na zasadach określonych w przepisach prawa.</li>
+<li>Organizator nie odpowiada za utratę lub uszkodzenie rzeczy osobistych Uczestniczki, jeżeli szkoda powstała z przyczyn, za które Organizator nie ponosi odpowiedzialności.</li>
+<li>Organizator nie ponosi odpowiedzialności za indywidualne działania Uczestniczek, w szczególności spóźnienia, problemy z dojazdem i zachowania niezgodne z prawem, z zastrzeżeniem odpowiedzialności wynikającej z przepisów prawa.</li>
+<li>Organizator nie gwarantuje osiągnięcia przez Uczestniczki określonych rezultatów biznesowych, finansowych ani rozwojowych.</li>
+<li>Udział w poszczególnych aktywnościach rozwojowych jest dobrowolny.</li>
+</ol>
+
+<h3>§ 5. Utrwalanie i wykorzystanie wizerunku</h3>
+<ol>
+<li>Przebieg Wydarzenia jest utrwalany za pomocą fotografii oraz nagrań audiowizualnych. Materiały mogą obejmować przebieg Wydarzenia, aktywności networkingowe, wypowiedzi Uczestniczek oraz indywidualne prezentacje.</li>
+<li>Utrwalanie i rozpowszechnianie wizerunku jest nieodłączną częścią Wydarzenia. Zgoda na nie jest warunkiem udziału w Wydarzeniu.</li>
+<li>Akceptując Regulamin, Uczestniczka udziela Organizatorowi nieodpłatnego zezwolenia na utrwalanie, obróbkę i wielokrotne rozpowszechnianie swojego wizerunku oraz wypowiedzi zarejestrowanych podczas Wydarzenia, w celach dokumentacyjnych, informacyjnych, reklamowych i promocyjnych, w szczególności:
+<ol type="a">
+<li>na stronach internetowych Organizatora;</li>
+<li>w mediach społecznościowych Organizatora;</li>
+<li>w materiałach reklamowych i promocyjnych dotyczących działalności Organizatora oraz wydarzeń organizowanych pod marką Rakieta Biznesu.</li>
+</ol></li>
+<li>Zezwolenie, o którym mowa w ust. 3, udzielane jest bez ograniczeń czasowych i terytorialnych.</li>
+<li>Osoba, która nie wyraża zgody na utrwalanie i rozpowszechnianie swojego wizerunku, nie może wziąć udziału w Wydarzeniu.</li>
+<li>Zezwolenie, o którym mowa w ust. 3, jest warunkiem udziału w Wydarzeniu i stanowi część umowy z Organizatorem. Może zostać odwołane wyłącznie z ważnych powodów, ze skutkiem na przyszłość, wiadomością wysłaną na adres kontakt@monikabochynska.pl. Odwołanie nie obejmuje materiałów rozpowszechnionych lub przekazanych do obróbki przed jego otrzymaniem, materiałów, w których Uczestniczka stanowi jedynie szczegół całości, takiej jak zgromadzenie lub Wydarzenie, ani materiałów przedstawiających kilka osób, z których usunięcie wizerunku Uczestniczki wymagałoby nieproporcjonalnych nakładów. Organizator zaprzestanie nowych publikacji obejmujących wizerunek Uczestniczki w terminie 30 dni od otrzymania skutecznego odwołania.</li>
+</ol>
+
+<h3>§ 6. Zmiana terminu, miejsca lub odwołanie Wydarzenia</h3>
+<ol>
+<li>Organizator może wprowadzić uzasadnione zmiany organizacyjne w harmonogramie, w szczególności zmianę kolejności aktywności, godzin ich realizacji w granicach określonych w § 1 ust. 4 lub składu zaproszonych ekspertek, z zachowaniem zasadniczego charakteru Wydarzenia.</li>
+<li>W przypadku ważnych przyczyn niezależnych od Organizatora, w szczególności choroby osób niezbędnych do przeprowadzenia Wydarzenia, niedostępności obiektu, awarii technicznych, zagrożenia bezpieczeństwa lub siły wyższej, Organizator może zmienić termin lub miejsce Wydarzenia albo je odwołać.</li>
+<li>O zmianach Organizator informuje Uczestniczki niezwłocznie, drogą elektroniczną.</li>
+<li>W przypadku istotnej zmiany terminu lub miejsca Wydarzenia Uczestniczka, która nie akceptuje zmiany, może zrezygnować z udziału bez opłaty, o której mowa w § 3 ust. 5.</li>
+<li>W przypadku zmiany terminu lub odwołania Wydarzenia Organizator zaproponuje Uczestniczkom udział w nowym terminie lub odpowiednie rozwiązanie zastępcze, z uwzględnieniem zakresu świadczeń przewidzianych w programie Rakieta Biznesu – Mastermind.</li>
+<li>Odpowiedzialność Organizatora za dodatkowe koszty poniesione przez Uczestniczki w związku ze zmianą lub odwołaniem Wydarzenia oceniana jest zgodnie z przepisami prawa.</li>
+</ol>
+
+<h3>§ 7. Reklamacje</h3>
+<ol>
+<li>Organizator zobowiązuje się przeprowadzić Wydarzenie zgodnie z jego opisem, Regulaminem oraz informacjami przekazanymi Uczestniczkom.</li>
+<li>Uczestniczka może złożyć reklamację dotyczącą organizacji lub realizacji Wydarzenia drogą elektroniczną na adres kontakt@monikabochynska.pl lub pisemnie na adres siedziby Organizatora.</li>
+<li>Reklamacja powinna zawierać dane umożliwiające identyfikację Uczestniczki, opis zastrzeżeń oraz żądanie.</li>
+<li>Organizator rozpatruje reklamację i udziela odpowiedzi w terminie 14 dni od jej otrzymania.</li>
+<li>Postanowienia niniejszego paragrafu nie ograniczają uprawnień przysługujących Uczestniczkom na podstawie bezwzględnie obowiązujących przepisów prawa.</li>
+</ol>
+
+<h3>§ 8. Dane osobowe</h3>
+<ol>
+<li>Administratorem danych osobowych Uczestniczek jest Organizator. Kontakt w sprawach danych osobowych: kontakt@monikabochynska.pl.</li>
+<li>Organizator przetwarza dane podane w formularzu zgłoszeniowym (imię, nazwisko, adres e-mail, numer telefonu, informacja o wyborze posiłku mięsnego lub wegetariańskiego) oraz wizerunek i wypowiedzi Uczestniczek utrwalone podczas Wydarzenia.</li>
+<li>Dane przetwarzane są w celu:
+<ol type="a">
+<li>potwierdzenia udziału, organizacji i przeprowadzenia Wydarzenia oraz kontaktu z Uczestniczkami – na podstawie art. 6 ust. 1 lit. b RODO;</li>
+<li>utrwalania i rozpowszechniania wizerunku na zasadach § 5 – na podstawie art. 6 ust. 1 lit. b RODO w związku z art. 81 ust. 1 ustawy o prawie autorskim i prawach pokrewnych;</li>
+<li>dochodzenia opłaty, o której mowa w § 3 ust. 5, oraz ustalenia, dochodzenia lub obrony roszczeń – na podstawie art. 6 ust. 1 lit. f RODO.</li>
+</ol></li>
+<li>Odbiorcami danych mogą być podmioty wspierające Organizatora w organizacji Wydarzenia, w szczególności dostawcy usług hostingowych, poczty elektronicznej i formularzy, fotograf lub operator nagrań oraz restauracja w zakresie liczby uczestniczek i wyboru posiłku.</li>
+<li>Dane przechowywane są przez okres niezbędny do przeprowadzenia i rozliczenia Wydarzenia, a następnie przez okres przedawnienia roszczeń. Wizerunek wykorzystywany jest do czasu skutecznego odwołania zezwolenia na zasadach § 5 ust. 6.</li>
+<li>Uczestniczce przysługuje prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia, wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie oraz prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych.</li>
+<li>Podanie danych jest dobrowolne, ale niezbędne do potwierdzenia udziału.</li>
+</ol>
+
+<h3>§ 9. Postanowienia końcowe</h3>
+<ol>
+<li>Regulamin jest dostępny na stronie zgłoszeniowej Wydarzenia w formie umożliwiającej jego pobranie, utrwalenie i wydrukowanie.</li>
+<li>W sprawach nieuregulowanych Regulaminem zastosowanie mają postanowienia <a href="https://docs.google.com/document/d/1IZJOkUI85WsuehNkjQl5gu3p6cUJTtCWrhfL04xH914/edit?usp=sharing">Regulaminu serwisu oraz sprzedaży i świadczenia usług drogą elektroniczną</a> oraz przepisy prawa polskiego.</li>
+<li>W przypadku sprzeczności między Regulaminem a Regulaminem serwisu w zakresie zasad uczestnictwa w Wydarzeniu pierwszeństwo mają postanowienia niniejszego Regulaminu, z zastrzeżeniem bezwzględnie obowiązujących przepisów prawa.</li>
+<li>Nieważność lub bezskuteczność któregokolwiek z postanowień Regulaminu nie wpływa na ważność pozostałych postanowień.</li>
+</ol>
+
+      <p style="margin-top:20px"><a href="https://docs.google.com/document/d/1hw_Df405iS8fg9ewCCSOHq5KY5cZ0t6RxjlOAlX5jrI/edit?usp=sharing" target="_blank" rel="noopener">Otwórz regulamin w osobnym oknie, aby go pobrać lub wydrukować</a></p>
+    </div>
+  </details>
+
+  <footer>BWT SOLUTIONS Sp. z o.o. · <a href="mailto:kontakt@monikabochynska.pl">kontakt@monikabochynska.pl</a></footer>
+</main>
+
+<script>
+(function(){
+  var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSdWmqQ0yBo5a7hvW_Xx3_C-VxP7c5YMH8RfIPReSfxfGucgaw/formResponse';
+  var F = {name:'entry.1786668518', email:'entry.1564337921', phone:'entry.1299499746', meat:'entry.382476381', terms:'entry.1046359831'};
+  var DEADLINE = new Date('2026-12-16T00:00:00+01:00');
+
+  var form = document.getElementById('rsvp');
+  var btn = document.getElementById('submitBtn');
+
+  if (new Date() >= DEADLINE) {
+    document.getElementById('formCard').style.display = 'none';
+    document.getElementById('closed').style.display = 'block';
+  }
+
+  document.getElementById('regLink').addEventListener('click', function(){
+    document.getElementById('regulamin').open = true;
+  });
+
+  function setInvalid(key, bad){
+    var el = form.querySelector('[data-f="'+key+'"]');
+    el.classList.toggle('invalid', bad);
+    return !bad;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    var meatEl = form.querySelector('input[name="meat"]:checked');
+    var terms = document.getElementById('terms').checked;
+
+    var ok = true;
+    ok = setInvalid('name', name.length < 3) && ok;
+    ok = setInvalid('email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) && ok;
+    ok = setInvalid('phone', phone.replace(/\D/g,'').length < 9) && ok;
+    ok = setInvalid('meat', !meatEl) && ok;
+    ok = setInvalid('terms', !terms) && ok;
+    if (!ok) {
+      var first = form.querySelector('.field.invalid');
+      if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Wysyłam…';
+
+    var data = new URLSearchParams();
+    data.append(F.name, name);
+    data.append(F.email, email);
+    data.append(F.phone, phone);
+    data.append(F.meat, meatEl.value);
+    data.append(F.terms, 'Wyrażam zgodę');
+
+    fetch(FORM_URL, {method:'POST', mode:'no-cors', body:data})
+      .then(function(){
+        document.getElementById('formCard').style.display = 'none';
+        document.getElementById('done').style.display = 'block';
+        window.scrollTo({top:0, behavior:'smooth'});
+      })
+      .catch(function(){
+        btn.disabled = false;
+        btn.textContent = 'Potwierdzam swój udział';
+        alert('Coś poszło nie tak z wysyłką. Spróbuj jeszcze raz albo napisz na kontakt@monikabochynska.pl.');
+      });
+  });
+
+  form.addEventListener('input', function(e){
+    var f = e.target.closest('.field');
+    if (f) f.classList.remove('invalid');
+  });
+  form.addEventListener('change', function(e){
+    var f = e.target.closest('.field');
+    if (f) f.classList.remove('invalid');
+  });
+})();
+</script>
+</body>
+</html>
