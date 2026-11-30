@@ -32,7 +32,9 @@
   h2{font-size:22px;color:var(--ink);margin:0 0 10px;font-weight:700}
   .free{background:var(--pink-soft);border-radius:18px;padding:18px 20px;margin:0 0 18px;color:var(--ink)}
   .free strong{color:var(--pink)}
-  .deadline{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;margin:4px 0 22px}
+  .deadline{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;margin:4px 0 10px}
+  .small{font-size:13.5px;line-height:1.55;color:var(--grey);margin:0 0 24px}
+  .small a{color:var(--pink);font-weight:600}
   label{display:block;font-weight:600;color:var(--ink);font-size:15px;margin:0 0 6px}
   .field{margin:0 0 18px}
   input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid transparent;border-radius:14px;padding:13px 16px;outline:none;transition:border-color .15s}
@@ -94,6 +96,7 @@
     <h2>Potwierdź swój udział</h2>
     <div class="free">Twoje miejsce jest <strong>zawarte w ramach Mastermindu</strong>. Nie kupujesz biletu i nie dokonujesz żadnej płatności. Żeby oficjalnie zarezerwować miejsce, wypełnij formularz i zaakceptuj regulamin.</div>
     <span class="deadline">Na potwierdzenie czekam do 15 grudnia 2026</span>
+    <p class="small">Brak potwierdzenia do tego dnia uniemożliwi Ci udział w wydarzeniu. Jeśli potwierdzisz udział, a coś Ci wypadnie, możesz zrezygnować bez ponoszenia kosztów do 5 stycznia 2027. Koniecznie sprawdź szczegóły w <a href="#regulamin" class="regJump">regulaminie</a> na dole strony.</p>
 
     <form id="rsvp" novalidate>
       <div class="field" data-f="name">
@@ -296,8 +299,8 @@
     document.getElementById('closed').style.display = 'block';
   }
 
-  document.getElementById('regLink').addEventListener('click', function(){
-    document.getElementById('regulamin').open = true;
+  document.querySelectorAll('#regLink, .regJump').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('regulamin').open = true; });
   });
 
   function setInvalid(key, bad){
